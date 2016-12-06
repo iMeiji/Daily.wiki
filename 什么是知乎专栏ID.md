@@ -1,4 +1,4 @@
-> 在我的**[知乎专栏](https://github.com/iMeiji/Daily)**App里面有个功能是自定义添加专栏Id, 我猜很多人不知道什么是专栏Id  
+> 在我的**[知乎专栏](https://github.com/iMeiji/Daily)**App里面有个功能是自定义添加专栏ID, 我猜很多人不知道什么是专栏ID  
 下面我讲讲什么是专栏ID, 如何获取专栏ID, 以及如何添加专栏ID 
 
 什么是专栏ID
