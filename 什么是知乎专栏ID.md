@@ -10,7 +10,7 @@
 ###　PC端
 打开 https://zhuanlan.zhihu.com  
 
-<img src="https://ooo.0o0.ooo/2016/12/06/5846afe48a3e0.jpg" alt="1.jpg" title="1.jpg" width="1024" height="768"/>  
+<img src="https://ooo.0o0.ooo/2016/12/06/5846afe48a3e0.jpg" alt="1.jpg" title="1.jpg" />  
 
 如图所示 `https://zhuanlan.zhihu.com/burun`   
 最后的**`burun`**就是一个专栏ID  
